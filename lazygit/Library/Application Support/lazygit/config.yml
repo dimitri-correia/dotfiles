@@ -1,0 +1,43 @@
+gui:
+  sidePanelWidth: 0.2
+  mouseEvents: false
+  expandFocusedSidePanel: true
+  expandedSidePanelWeight: 5
+  shrinkSidePanelsToContent: true
+  theme:
+    activeBorderColor:
+      - blue
+    authorColors:
+      "Dimitri Correia": "cyan"
+    branchColorPatterns:
+      "master": "cyan"
+      "production": "red"
+      "playground": "yellow"
+      "next-production": "red"
+  showNumstatInFilesView: true
+  showCommandLog: false
+  commandLogSize: 400
+  nerdFontsVersion: "3"
+  commitHashLength: 0
+  showDivergenceFromBaseBranch: "arrowAndNumber"
+  sidePanels:
+    - [files, worktrees, submodules]
+    - [branches, remotes]
+    - [commits, tags]
+    - [stash, reflog, status]
+git:
+  commit:
+    autoWrapCommitMessage: false
+  diffContextSize: 8
+  branchPrefix: "TASK-"
+  commitPrefix:
+    - pattern: "^(TASK-\\d+)-.*"
+      replace: "$1 "
+  diffRenderers:
+    - command: diff-so-fancy
+    - command: delta --dark --paging=never --commit-style box --side-by-side
+customCommands:
+  - key: "o"
+    command: "code ."
+    description: "Open in VS Code"
+    context: "global"

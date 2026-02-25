@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(just fmt *)",
+      "Bash(cargo --version)",
+      "Bash(rustfmt --version)",
+      "Bash(rustup show *)",
+      "Bash(rustup toolchain *)",
+      "Bash(cargo fmt *)",
+      "Bash(rustfmt /Users/dim/github/dim-dim-health/dioxus/common/src/pages/calorie_tracking/page.rs --edition 2021)",
+      "Bash(just lint *)",
+      "Bash(cargo clippy *)",
+      "Bash(grep -v \"^$\")",
+      "Bash(python -m pytest omnidoc/tests/test_integration_helper.py -v)",
+      "Bash(python3)",
+      "Bash(grep -E \"\\\\.\\(jsx|js|tsx|ts\\)$\")",
+      "Bash(python3 -c \"import jinja2; print\\(jinja2.__version__\\)\")",
+      "Bash(grep -E \"\\\\.\\(jsx|js\\)$\")",
+      "Bash(python3 -c \"import markupsafe; print\\(markupsafe.__version__\\)\")",
+      "Bash(npx flow *)",
+      "Bash(./in-env python -c ' *)",
+      "Bash(./in-env grep *)",
+      "Bash(./in-env sed *)",
+      "Bash(python3 -)",
+      "Bash(./in-env python3 *)"
+    ]
+  },
+  "enabledPlugins": {
+    "caveman@caveman": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    }
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "tui": "fullscreen",
+  "effortLevel": "high",
+  "statusLine": {
+    "type": "command",
+    "command": "bash \"/Users/dim/.claude/plugins/cache/caveman/caveman/c2ed24b3e5d4/hooks/caveman-statusline.sh\""
+  },
+  "model": "sonnet",
+  "hooks": {"SessionStart":[{"matcher":"^(startup|resume|clear|compact|fork)$","hooks":[{"type":"command","command":"bash '/Users/dim/.claude/hooks/herdr-agent-state.sh' session","timeout":10}]}]}
+}

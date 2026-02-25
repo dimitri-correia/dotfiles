@@ -1,0 +1,6 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export EDITOR:nvim
+SETUVAR --export UV_PROJECT_ENVIRONMENT:venv
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/Users/dim/\x2elocal/bin\x1e/Users/dim/\x2ecargo/bin\x1e/opt/homebrew/opt/postgresql\x4018/bin\x1e/Users/dim/\x2enix\x2dprofile/bin\x1e/nix/var/nix/profiles/default/bin
